@@ -1,0 +1,47 @@
+Field Category,Field Name,Field Type,Required,Notes/Options
+Client Identity,Client Name,Text,Yes,
+Client Identity,Brand/Business Name,Text,Yes,
+Client Identity,Niche,Dropdown,Yes,"Fitness Coach, Life Coach, Business Coach, Career Coach, Health/Nutrition Coach, Mindset Coach, Relationship Coach, Skill Trainer, Other"
+Client Identity,Sub-niche,Text,Yes,"Be specific — e.g., weight loss for women 30+"
+Client Identity,Years in Business,Dropdown,Yes,"<1, 1-3, 3-5, 5+"
+Client Identity,Instagram Followers (approx),Number,Yes,
+Client Identity,Email List Size (approx),Number,No,
+Client Identity,City/Location,Text,Yes,
+The Offer,What Are They Selling?,Dropdown,Yes,"Course, Group Coaching, 1:1 Coaching, Workshop, Membership, Hybrid"
+The Offer,Offer Name,Text,Yes,
+The Offer,Price (INR),Number,Yes,
+The Offer,Offer Duration,Text,Yes,"e.g., 8 weeks, 3 months, ongoing"
+The Offer,Checkout Page URL,URL,Yes,
+The Offer,Transformation Promise (one line),Text,Yes,"This becomes the LP headline seed"
+The Offer,Top 3 Objections Buyers Have,Text,Yes,"Comma separated"
+Target Audience,Ideal Buyer Description,Text,Yes,"Age range, gender, profession/life stage"
+Target Audience,Buyer's Biggest Pain Point,Text,Yes,
+Target Audience,What Buyer Has Tried Before,Text,Yes,
+Target Audience,Buyer's Desired State,Text,Yes,"What does their life look like after?"
+Target Audience,Geographic Targeting,Dropdown,Yes,"All India, Metro Cities Only, Specific Cities, NRI Audience"
+Target Audience,Specific Cities (if applicable),Text,No,
+Brand & Tone,Brand Perception Goals,Multi-select,Yes,"Expert, Friendly, Motivational, No-nonsense, Spiritual, Data-driven, Relatable, Premium"
+Brand & Tone,Phrases Client Uses Often,Text,No,
+Brand & Tone,Words/Phrases to Avoid,Text,No,
+Brand & Tone,Competitor/Aspirational References (URLs),Text,No,"Up to 3 Instagram handles or URLs"
+Assets,Google Drive Folder Link,URL,Yes,"Client uploads photos, logos, testimonials here"
+Assets,Has Video Testimonials?,Dropdown,Yes,"Yes, No"
+Assets,Has Written Testimonials/Screenshots?,Dropdown,Yes,"Yes, No"
+Assets,Has Professional Headshot?,Dropdown,Yes,"Yes, No"
+Assets,Number of Usable Images (estimate),Number,Yes,
+Ads & Budget,Daily Ad Budget (INR),Number,Yes,
+Ads & Budget,Meta Business Manager Set Up?,Dropdown,Yes,"Yes, No, Partially"
+Ads & Budget,Has Run Meta Ads Before?,Dropdown,Yes,"Yes - successful, Yes - didn't work, No"
+Ads & Budget,What Worked/Didn't (if applicable),Text,No,
+Ads & Budget,Meta Pixel Installed?,Dropdown,Yes,"Yes, No, Don't Know"
+Organic Content,Currently Posting on Instagram?,Dropdown,Yes,"Yes - regularly, Yes - inconsistently, No"
+Organic Content,Willing to Film Raw Video for Reels?,Dropdown,Yes,"Yes, No, Maybe with guidance"
+Organic Content,Content Style Preference,Dropdown,Yes,"Educational, Storytelling, Motivational, Behind-the-scenes, Mix"
+Organic Content,Topics to Cover,Text,No,
+Organic Content,Topics to Avoid,Text,No,
+Internal Notes,Call Summary Notes,Long Text,Yes,"Raw notes from the call"
+Internal Notes,Team Member Who Conducted Call,Text,Yes,
+Internal Notes,Client Energy/Vibe Check,Dropdown,Yes,"Very Engaged, Cooperative, Uncertain, Difficult"
+Internal Notes,Red Flags or Special Considerations,Text,No,
+Internal Notes,Priority Level,Dropdown,Yes,"High, Medium, Low"
+Internal Notes,Target Go-Live Date,Date,Yes,
