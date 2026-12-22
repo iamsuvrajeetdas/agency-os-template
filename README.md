@@ -70,10 +70,7 @@ Each step is a set of prompts that Claude runs. The team reviews every output be
 │   ├── master-tracking-sheet.csv    ← Import into Google Sheets Tab 2
 │   └── weekly-performance-tracker.csv ← Import into Google Sheets Tab 3
 │
-├── /clients
-│   └── /sample-client
-│       └── /performance
-│
+├── /clients                         ← created by the tool, one folder per client
 │
 └── README.md                        ← This file
 ```
